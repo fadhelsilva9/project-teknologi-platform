@@ -1,0 +1,32 @@
+# ==========================================
+# File yang TIDAK akan diunggah ke repositori
+# ==========================================
+
+# Rahasia & Kata Sandi
+secrets/
+*.env
+.env
+
+# Data & Cadangan Lokal
+backup/*.sql
+backup/*.sql.gz
+backup/*.log
+*.log
+
+# Data Database Lokal
+postgres_data/
+
+# File Sementara
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Dokumentasi Internal (opsional)
+# docs/
+
+.env
+secrets/
+k8s/01-secrets.yaml
+
+backup/
